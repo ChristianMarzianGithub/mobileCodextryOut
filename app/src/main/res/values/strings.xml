@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">List Manager</string>
+    <string name="empty_lists_message">Tap the + button to start a new list.</string>
+    <string name="add_list">Add List</string>
+    <string name="add_item">Add Item</string>
+    <string name="delete_list">Delete List</string>
+    <string name="delete_item">Delete Item</string>
+    <string name="list_name_placeholder">List name</string>
+    <string name="item_name_placeholder">Item description</string>
+    <string name="lists_title">Your Lists</string>
+</resources>
