@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="seed">#6750A4</color>
-    <color name="primary">#6750A4</color>
-    <color name="onPrimary">#FFFFFF</color>
-    <color name="surface">#FFFBFE</color>
-    <color name="onSurface">#1C1B1F</color>
+    <color name="md_theme_primary">#6750A4</color> <!-- Purple, or replace with your own hex -->
+    <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_secondary">#625b71</color> <!-- Optional -->
 </resources>
